@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Power quality classifier</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/public/base.css"><link rel="stylesheet" href="/public/style.css">
+</head><body>
+<header><h1>Power quality classifier</h1><div class="pick"><label for="kind">Signal</label><select id="kind"></select><button id="new" type="button">New signal</button></div></header>
+<main>
+  <section class="sum"><p id="verdict" role="status"></p><p id="sub" class="hint"></p></section>
+  <section><h2>Grid voltage</h2><p class="hint">Draw on the wave to change it.</p><div id="wave"></div></section>
+  <div class="two">
+    <section><h2>Answer of the network</h2><div id="bars"></div></section>
+    <section><h2 class="gap">Signal</h2>
+      <div class="slide"><label for="level">Strength</label><output id="level-out" for="level"></output><input id="level" type="range" min="0" max="100" value="60"></div>
+      <div class="slide"><label for="noise">Noise</label><output id="noise-out" for="noise"></output><input id="noise" type="range" min="0" max="15" step="0.5" value="2"></div></section>
+  </div>
+</main>
+<script type="module" src="/public/app.js"></script>
+</body></html>

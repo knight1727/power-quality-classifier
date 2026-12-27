@@ -1,0 +1,16 @@
+{
+  "name": "power-quality-classifier",
+  "version": "1.0.0",
+  "description": "Small neural network, trained from scratch, that names voltage disturbances",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test",
+    "train": "node scripts/train.js",
+    "experiments": "node scripts/experiments.js"
+  }
+}
